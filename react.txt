@@ -1,0 +1,67 @@
+1.
+what is react js?
+React is an open-source JavaScript library 
+using Virtual DOM for the creation of single-page applications 
+ 
+ 
+ who create JS 
+In 2011, Jordan Walke, a software engineer at Facebook, developed the  React to dealing with these challenges while maintaining the News Feed  and updates
+
+versions 
+React 18
+Concurrent Rendering work on multiple tasks simultaneously
+Automatic Batching Multiple state updates are automatically grouped into a single re-render
+
+React 19
+upcoming feature that will automatically optimize components, reducing the need for manual memoization  use memo
+
+library vs Frameworks
+A library is essentially a collection of prewritten code that developers can use to perform common tasks
+Frameworks define the flow of control in an application,based on you must follow their structure.
+
+features 5
+
+Virtual DOM
+Component-Based Architecture
+JSX (JavaScript XML)
+React Hooks
+One-Way Data Binding
+
+
+2.
+library vs Frameworks
+A library is essentially a collection of prewritten code that developers can use to perform common tasks
+Frameworks define the flow of control in an application,based on you must follow their structure.
+
+is js is library or framework
+JavaScript is a libraries provide reusable functions and components for specific tasks 
+
+3.
+features of JS
+Virtual DOM
+React uses a Virtual DOM to optimize UI  Instead of updating the entire real DOM 
+components
+It allows code reusability, maintainability, and scalability and Can be functional or class-based
+one way Binding
+data flows in a single direction from parent components to child components using props so we can predict
+State Management
+React manages component state efficiently using the useState hook 
+JSX (JavaScript XML)
+React uses JSX, a syntax extension that allows developers to write HTML inside JavaScript
+
+4.
+real dom
+hierarchical representation of a webpage's HTML structure as a tree of nodes
+Virtual DOM
+hange of a property, it only updates the corresponding nodes and not the entire tree
+upon any change of a property, it only updates the corresponding nodes and not the entire tree. 
+That makes it a quick and efficient alternative.
+
+5.
+A Multi-Page Application (MPA) is a traditional web application architecture where each new page or view is 
+loaded from the server with a full page refresh.
+A Single-Page Application (SPA) is a web application that loads a single HTML page and dynamically updates  with the app. 
+SPAs use JavaScript and APIs to fetch data and render the entire user interface on the client-side without needing page reloads.
+React uses SPA Because it have Virtual dom which modified element changes
+
+
